@@ -1,0 +1,9 @@
+# OS junk — git has no business tracking it.
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Partial downloads from an interrupted transfer must never be committed.
+*.part
+*.crdownload
+*.tmp
