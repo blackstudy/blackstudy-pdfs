@@ -15,6 +15,9 @@ blackstudy-pdfs/
     └── <subject-slug>/          matches the slug in blackstudy-resources
         ├── unit-1-notes.pdf
         └── unit-2-normalisation-v2.pdf
+└── exams/                       programme-wide documents (date sheets)
+    ├── bca-iii-dec-2026.pdf
+    └── cbse-xii-2027.pdf
 ```
 
 Subject slugs are defined in
